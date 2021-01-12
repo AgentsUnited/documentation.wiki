@@ -1,5 +1,3 @@
-# Welcome to the AgentsUnited wiki!
-
 # Tutorials
 
 ## Unity
