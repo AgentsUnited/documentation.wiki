@@ -1,5 +1,3 @@
-# Adding an ASAP agent to a Unity scene
-
 In this tutorial we will design a new UMA agent, add it to your scene and configure it to be controlled by ASAP. Before starting this tutorial, make sure you have [set up your Unity scene](Configuring-a-new-Unity-project-for-Agents-United) with the required assets and game objects. When completed you can [configure the agent as an actor](Configuring a Unity agent as a dialogue actor) in one of your DAF or WOOL dialogues.
 
 # Creating an UMA agent
