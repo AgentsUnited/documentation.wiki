@@ -1,6 +1,6 @@
 # Configuring a new Unity project for Agents United
 
-In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new UMA agents and add them to the scene](Adding an ASAP agent to a Unity scene).
+In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new UMA agents and add them to the scene](https://github.com/AgentsUnited/documentation/wiki/Adding-an-ASAP-agent-to-a-Unity-scene).
 
 # Create a new 3D project
 
@@ -12,7 +12,7 @@ First, download and import 3rd party [UMA 2 (Unity Multipurpose Avatar)](https:/
 
 To integrate UMA with ASAP and Agents United you need to add assets [ASAPToolkitUnity](https://github.com/ArticulatedSocialAgentsPlatform/ASAPToolkitUnity) and [assets-unity](https://github.com/AgentsUnited/unity-assets) to your project. You can download from GitHub and unzip the files manually into your project's `Assets` folder.
 
-ALternatively, if you use Git for your project, you can add the assets as a submodule. Open a terminal and navigate to your project's `Assets` folder. Then add each submodule:
+Alternatively, if you use Git for your project, you can add the assets as a submodule. Open a terminal and navigate to your project's `Assets` folder. Then add each submodule:
 
 - `git submodule add https://github.com/ArticulatedSocialAgentsPlatform/ASAPToolkitUnity.git`
 - `git submodule add https://github.com/AgentsUnited/unity-assets.git`
