@@ -1,0 +1,1 @@
+# Configuring a new Unity project for Agents United
