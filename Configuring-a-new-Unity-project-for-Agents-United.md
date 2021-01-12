@@ -1,6 +1,6 @@
 # Configuring a new Unity project for Agents United
 
-In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new UMA agents and add them to the scene](https://github.com/AgentsUnited/documentation/wiki/Adding-an-ASAP-agent-to-a-Unity-scene).
+In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new UMA agents and add them to the scene](Adding-an-ASAP-agent-to-a-Unity-scene.md).
 
 # Create a new 3D project
 
