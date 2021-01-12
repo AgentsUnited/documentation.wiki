@@ -1,6 +1,6 @@
 # Configuring a new Unity project for Agents United
 
-In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new UMA agents and add them to the scene](Adding-an-ASAP-agent-to-a-Unity-scene).
+In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new ASAP agents and add them to the scene](Adding-an-ASAP-agent-to-a-Unity-scene).
 
 # Create a new 3D project
 
@@ -8,7 +8,7 @@ From your Unity Hub create a new 3D project. This tutorial was created with Unit
 
 # Import assets required for ASAP agents
 
-First, download and import 3rd party [UMA 2 (Unity Multipurpose Avatar)](https://assetstore.unity.com/packages/3d/characters/uma-2-unity-multipurpose-avatar-35611) assets into your project. This is the avatar system that is used by ASAP. For Unity 2019 you should try with the latest version available from the asset store. For older Unity versions you can browse through the [older releases](https://github.com/umasteeringgroup/UMA/releases/) to find a compatible version. For Unity 2017.4.40 [UMA v2.8.5 RC2](https://github.com/umasteeringgroup/UMA/releases/tag/v2.8.5rc2) seems to work fine.
+First, download and import 3rd party [UMA 2 (Unity Multipurpose Avatar)](https://assetstore.unity.com/packages/3d/characters/uma-2-unity-multipurpose-avatar-35611) assets into your project. This is the avatar system that is used by ASAP. For Unity 2019 you should try with the latest version available from the asset store. For older Unity versions you can browse through the [older releases](https://github.com/umasteeringgroup/UMA/releases/) to find a compatible version. For Unity 2017.4.40 [UMA v2.8 RC3](https://github.com/umasteeringgroup/UMA/releases/tag/v2.8rc3) seems to work fine.
 
 To integrate UMA with ASAP and Agents United you need to add assets [ASAPToolkitUnity](https://github.com/ArticulatedSocialAgentsPlatform/ASAPToolkitUnity) and [assets-unity](https://github.com/AgentsUnited/unity-assets) to your project. You can download from GitHub and unzip the files manually into your project's `Assets` folder.
 
@@ -21,7 +21,7 @@ Open your Unity project and the new assets will automatically be imported. You m
 
 # Import assets required for GRETA agents
 
-TODO
+TODO: Where to find the required assets
 
 # Configure the essential game objects and scripts
 
@@ -46,6 +46,10 @@ There are several components that you may configure:
 ## UMA DCS
 
 UMA used the Dynamic Character System (DCS) to generate avatars at runtime based on a predefined recipe ([more information](http://umadocs.secretanorak.com/doku.php?id=knowledgebase:dynamic_character_system)). Drag the `UMA/Getting Started/UMA_DCS` prefab to your scene hierarchy. You don't need to edit any settings for now.
+
+## GRETA
+
+TODO: How to configure the ports and the object trackers etc
 
 # Make a basic scene
 
