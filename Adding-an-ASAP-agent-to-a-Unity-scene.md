@@ -42,7 +42,7 @@ A new game object has been created with several components.
 This is the core UMA script that loads the agent when the game runs. 
 
 - Make sure that the `Active Race` matches the race of your recipe (HumanMaleDCS or HumanFemaleDCS)
-- Select your customised agent recipe in `Advanced Option -> Uma Recipe`
+- Select your customised agent recipe in `Advanced Options -> Uma Recipe`
 
 **Dynamic UMA Skeleton**<br>
 This maps the UMA skeleton onto the skeleton representation of an ASAP agent. You do not need to change this.
