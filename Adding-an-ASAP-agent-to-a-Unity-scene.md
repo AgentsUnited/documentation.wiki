@@ -26,7 +26,7 @@ With the scene still playing, select the `UMADynamicCharacterAvatar` in the proj
 
 [[images/unity/uma-save-recipe.png]]
 
-Then from Unity main menu select `UMA -> Load and Save -> Save DynamicCharacterAvatar(s) asset (optimized)` and save the asset somewhere in your project's Assets folder (you should probably give it an easily recognisable name like `agent fdkjfd final FINAL 2 (copy).asset` or `my_first_agent.asset` so you can find it back again later). You can now stop the scene.
+Then from Unity main menu select `UMA -> Load and Save -> Save DynamicCharacterAvatar(s) asset (optimized)` and save the asset somewhere in your project's Assets folder (you should probably give it a memorable name like `agent fdkjfd final FINAL 2 (copy).asset` or `my_first_agent.asset` so you can find it back again later). You can now stop the scene.
 
 [[images/unity/uma-save-recipe-2.png]]
 
