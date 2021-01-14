@@ -26,7 +26,7 @@ With the scene still playing, select the `UMADynamicCharacterAvatar` in the proj
 
 [[images/unity/uma-save-recipe.png]]
 
-Then from Unity main menu select `UMA -> Load and Save -> Save DynamicCharacterAvatar(s) asset (optimized)` and save the asset somewhere in your project's Assets folder (you should probably give it an easily recognisable name like `agent fdkjfd final FINAL 2 (copy).asset` so you can find it back again later). You can now stop the scene.
+Then from Unity main menu select `UMA -> Load and Save -> Save DynamicCharacterAvatar(s) asset (optimized)` and save the asset somewhere in your project's Assets folder (you should probably give it an easily recognisable name like `agent fdkjfd final FINAL 2 (copy).asset` or `my_first_agent.asset` so you can find it back again later). You can now stop the scene.
 
 [[images/unity/uma-save-recipe-2.png]]
 
@@ -50,10 +50,11 @@ This maps the UMA skeleton onto the skeleton representation of an ASAP agent. Yo
 **UMA Bone Pose Face**<br>
 This maps the face bones for facial animations. You do not need to change this.
 
+<a name="basic-character"></a>
 **Basic Character**<br>
 This component links a specific ASAP agent to this UMA agent. It listens for joint rotations from the ASAP Realizer which it translates to the corresponding joints on the UMA skeleton.
 
-- The `Agent Id` is the crucial mapping between ASAP and UMA. The ID that you set here must match a corresponding ASAP characterID that you [configure in the intent planner module](Configuring-a-Unity-agent-as-a-dialogue-actor)
+- The `Agent Id` is the crucial mapping between ASAP and UMA. The ID that you set here must match a corresponding ASAP characterID that you [configure in the intent planner module](Configuring-a-Unity-agent-as-a-dialogue-actor). Enter something memorable like `MY_FIRST_AGENT`.
 
 Now you can play your scene and you should see your agent standing there.
 

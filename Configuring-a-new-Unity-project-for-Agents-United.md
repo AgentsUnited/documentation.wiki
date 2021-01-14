@@ -1,8 +1,10 @@
-In this tutorial we will create a new Unity project and import the required assets to hook it up with AgentsUnited. When completed you can [create new ASAP agents and add them to the scene](Adding-an-ASAP-agent-to-a-Unity-scene).
+In this tutorial we will create a new Unity project and import the required assets to hook it up with Agents United. Although we have [several Unity demo projects already available](https://github.com/AgentsUnited/unityproject), you may want to start with a fresh project that you can tweak to your needs. After completing this tutorial you can [create new ASAP agents and add them to your scene](Adding-an-ASAP-agent-to-a-Unity-scene).
 
 # Create a new 3D project
 
 From your Unity Hub create a new 3D project. This tutorial was created with Unity 2017 2017.4.40f1 LTS in mind. However, we have also tested with recent Unity 2017.4 LTS and Unity 2019.4 LTS.
+
+(Optional) You should configure Unity to render and play a scene in the background even if the Unity editor does not have focus. This helps when you are debugging issues and have to alt-tab between many open windows. From the main menu go to ` Edit -> Project Settings -> Player -> Resolution and Presentation` and check `Run In Background`.
 
 # Import assets required for ASAP agents
 
