@@ -4,7 +4,7 @@ We assume you have [set up your Unity scene](Configuring-a-new-Unity-project-for
 
 # Configuring ASAP to control your Unity agent
 
-Internally, ASAP has a representation of multiple agents and their positions relative to each other. It uses this information to execute and synchronise multi-agent behaviours in a coherent way. First, we need to make sure that our ASAP Realizer is aware of the agent in the Unity scene. 
+Internally, ASAP has a representation of multiple active agents and their positions relative to each other. It uses this information to execute and synchronise multi-agent behaviours in a coherent way. We need to make sure that the ASAP Realizer is aware of our agent in the Unity scene. 
 
 ASAP agents are initialised through an "agentspec" file, an XML configuration file that specifies various properties of the agent. In Agents United we store the agentspec files in [`/intent-planner/resource/MultiAgentSpecs/uma`](https://github.com/AgentsUnited/intent-planner/tree/master/resource/multiAgentSpecs/uma). 
 
