@@ -26,7 +26,7 @@ With the scene still playing, select the `UMADynamicCharacterAvatar` in the proj
 
 [[images/unity/uma-save-recipe.png]]
 
-Then from Unity main menu select `UMA -> Load and Save -> Save DynamicCharacterAvatar(s) asset (optimized)` and save the asset somewhere in your project's Assets folder. You can now stop the scene.
+Then from Unity main menu select `UMA -> Load and Save -> Save DynamicCharacterAvatar(s) asset (optimized)` and save the asset somewhere in your project's Assets folder (you should probably give it an easily recognisable name like `agent fdkjfd final FINAL 2 (copy).asset` so you can find it back again later). You can now stop the scene.
 
 [[images/unity/uma-save-recipe-2.png]]
 
@@ -36,10 +36,10 @@ Now open your own scene again. Drag the prefab `unity-assets/Prefabs/DynamicChar
 
 [[images/unity/uma-in-scene.png]]
 
-A new game object has been created with several components.
+A new game object `DynamicCharacterAvatar` has been created in your project hierarchy with several components:
 
 **Dynamic Character Avatar**<br>
-This is the core UMA script that loads the agent when the game runs. 
+This is the core UMA script that loads the agent when the game runs. It relies on the `UMA_DCS` game object being present in your scene.
 
 - Make sure that the `Active Race` matches the race of your recipe (HumanMaleDCS or HumanFemaleDCS)
 - Select your customised agent recipe in `Advanced Options -> Uma Recipe`
