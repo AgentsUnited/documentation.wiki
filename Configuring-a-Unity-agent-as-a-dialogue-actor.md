@@ -39,9 +39,11 @@ Next, play your unity scene and wait for your agent to appear. You will notice t
 
 [[images/asap/asap-console-unity-connected.png]]
 
-Note that your agent looks pretty much the same as it did before and is not yet doing anything particularly interesting. Your console in Unity may have some warnings but you should not see any errors at this point:
+Your console in Unity may have some warnings but you should not see any errors at this point:
 
 [[images/unity/unity-console-asap-connected.png]]
+
+Note that your agent looks pretty much the same as it did before and is not yet doing anything particularly interesting, yet...
 
 Now, we need to send some behaviour commands to your agent. Leave everything running, load a new command prompt or terminal and navigate to the root of your `intent-planner` directory. Enter the following command:
 
