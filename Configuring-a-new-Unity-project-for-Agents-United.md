@@ -55,7 +55,7 @@ TODO: How to configure the ports and the object trackers etc
 
 Now you should probably add some 3D game objects to your scene, like a ground plane, table, chairs etc. There are many great tutorials out there, a good place to start is the official [Unity Learn](https://learn.unity.com/) hub. 
 
-3D models and other assets can be bought and downloaded from the [Unity asset store](https://assetstore.unity.com/), or created in 3D modelling tools like [Blender](https://www.blender.org/). The University of Twente's Interaction Lab has made a growing collection of [open source assets](https://github.com/utwente-interaction-lab/unity-assets) available that are created by students, feel free to use these in your project.
+3D models and other assets can be bought and downloaded from the [Unity asset store](https://assetstore.unity.com/), or created in 3D modelling tools like [Blender](https://www.blender.org/). The University of Twente's Interaction Lab makes available a growing collection of [open source assets](https://github.com/utwente-interaction-lab/unity-assets) created by students, feel free to use these in your project.
 
 # Next steps
 
