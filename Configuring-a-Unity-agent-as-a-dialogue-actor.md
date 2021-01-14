@@ -8,7 +8,7 @@ Internally, ASAP has a representation of multiple agents and their positions rel
 
 ASAP agents are initialised through an "agentspec" file, an XML configuration file that specifies various properties of the agent. In Agents United we store the agentspec files in [`/intent-planner/resource/MultiAgentSpecs/uma`](https://github.com/AgentsUnited/intent-planner/tree/master/resource/multiAgentSpecs/uma). 
 
-For your agent you need to copy one of the existing xml files as a starting point. Copy `UMA1.xml` and rename it to something that you can remember (e.g. `MY_FIRST_AGENT.xml`). You can now [configure certain aspects of your agent](https://github.com/AgentsUnited/intent-planner#user-content-asap-agents), like its text-to-speech voice and the supported gestures.
+For your agent you need to copy one of the existing xml files as a starting point. Copy `UMA1.xml` and rename it to something that you can remember (e.g. `MY_FIRST_AGENT.xml`). You can now [configure certain aspects of your agent](https://github.com/AgentsUnited/intent-planner#asap-agents), like its text-to-speech voice and the supported gestures.
 
 Now we must tell ASAP to load your agentspec file during startup. The default launch configuration file is ['resource/couchlaunch.json'](https://github.com/AgentsUnited/intent-planner/blob/master/resource/couchlaunch.json). Open this file, remove the existing agent specs and add your own: 
 
@@ -21,7 +21,7 @@ Now we must tell ASAP to load your agentspec file during startup. The default la
 }
 ```
 
-The `charId` (character ID) must match the `Agent Id` of the Unity UMA agent, which is [configured](Adding-an-ASAP-agent-to-a-Unity-scene#basic-character) in the `Basic Character` component of your Unity scene's  `DynamicCharacterAvatar` game object.
+The `charId` (character ID) must match the `Agent Id` of the Unity UMA agent, which is [configured](Adding-an-ASAP-agent-to-a-Unity-scene#user-content-basic-character) in the `Basic Character` component of your Unity scene's  `DynamicCharacterAvatar` game object.
 
 ## Verify if it works
 
