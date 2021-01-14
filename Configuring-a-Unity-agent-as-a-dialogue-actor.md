@@ -43,9 +43,7 @@ Your console in Unity may have some warnings but you should not see any errors a
 
 [[images/unity/unity-console-asap-connected.png]]
 
-Note that your agent looks pretty much the same as it did before and is not yet doing anything particularly interesting, yet...
-
-Now, we need to send some behaviour commands to your agent. Leave everything running, load a new command prompt or terminal and navigate to the root of your `intent-planner` directory. Enter the following command:
+Note that your agent looks pretty much the same as it did before and is not yet doing anything particularly interesting. Now, we need to send some behaviour commands to your agent. Leave everything running, load a new command prompt or terminal and navigate to the root of your `intent-planner` directory. Enter the following command:
 
 ```
 ant run -Drun.main.class=eu.couch.hmi.starters.BmlWindowStarter -Drun.argline="-title \"ASAP BML CONTROL\" -requesttopic COUCH/BML/REQUEST/ASAP -feedbacktopic COUCH/BML/FEEDBACK/ASAP -scriptdir couchdemobml"
