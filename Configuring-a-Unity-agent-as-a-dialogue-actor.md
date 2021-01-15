@@ -59,7 +59,9 @@ A small graphical window should appear where you can enter some [BML commands](h
 ```
 
 SUCCESS! Your agent should wave and speak "hello world". If it does not, check the various console windows for any errors. 
+
 Potential issue #1: If errors are mentioning that you could not connect, make sure that DAF is running.
+
 Potential issue #2: If it does not seem to work, you cannot find any errors in the various console windows, and you checked the all your changes for spelling errors, and it is still not working, it might be an issue with msapi tts.
 
 You can leave Unity and ASAP running while you continue to the next step.
