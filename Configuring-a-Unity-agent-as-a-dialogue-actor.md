@@ -64,7 +64,7 @@ You can leave Unity and ASAP running while you continue to the next step.
 
 Potential issue #1: If errors are mentioning that you could not connect, make sure that DAF is running.
 
-Potential issue #2: If it does not seem to work, you cannot find any errors in the various console windows, and you checked the all your changes for spelling errors, and it is still not working, it might be an issue with msapi tts.
+Potential issue #2: If it does not seem to work, you cannot find any errors in the various console windows, and you checked all the changes you made for spelling errors, and it is still not working, it might be an issue with msapi tts.
 
 [[images/unity/hello-world.png]]
 
