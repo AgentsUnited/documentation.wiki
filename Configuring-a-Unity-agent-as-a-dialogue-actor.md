@@ -59,6 +59,7 @@ A small graphical window should appear where you can enter some [BML commands](h
 ```
 
 SUCCESS! Your agent should wave and speak "hello world". If it does not, check the various console windows for any errors. 
+Note: If errors are mentioning that you could not connect, make sure that DAF is running.
 
 You can leave Unity and ASAP running while you continue to the next step.
 
