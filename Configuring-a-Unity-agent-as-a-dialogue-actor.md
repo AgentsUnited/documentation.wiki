@@ -62,7 +62,7 @@ SUCCESS! Your agent should wave and speak "hello world". If it does not, check t
 
 You can leave Unity and ASAP running while you continue to the next step.
 
-Potential issue #1: If errors are mentioning that you could not connect, make sure that DAF is running.
+Potential issue #1: If errors are mentioning that you could not connect, make sure that [DAF is running](https://github.com/AgentsUnited/daf#build-and-run).
 
 Potential issue #2: If you cannot find any errors in the various console windows, and you checked all the changes you made for spelling errors, and it is still not working, it might be an issue with [the Microsoft Speech API TTS](https://github.com/hmi-utwente/HmiASAPWiki/wiki/MS-API-Voices). Check all the tips there or configure your agentspec to [use MaryTTS](https://github.com/AgentsUnited/intent-planner#asap-agents) instead.
 
