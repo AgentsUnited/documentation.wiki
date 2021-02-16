@@ -12,3 +12,6 @@
 ## WOOL Platform
 * [Documentation (Wiki)](https://github.com/woolplatform/wool/wiki)
 * [Documentation (WOOL Platform website)](https://www.woolplatform.eu/documentation.php)
+
+## Dialogue and Argumentation Framework
+* [DGDL & DGEP documentation](https://arg-tech.org/index.php/projects/dgdl/)
