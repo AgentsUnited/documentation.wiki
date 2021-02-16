@@ -6,3 +6,7 @@
 
 ## ASAP & Intent planner
 * [[Configuring a Unity agent as a dialogue actor]]
+
+## WOOL Platform
+* [Documentation (Wiki)](https://github.com/woolplatform/wool/wiki)
+* [Documentation (WOOL Platform website)](https://www.woolplatform.eu/documentation.php)
