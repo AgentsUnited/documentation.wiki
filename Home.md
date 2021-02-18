@@ -7,6 +7,10 @@
 ## ASAP & Intent planner
 * [[Configuring a Unity agent as a dialogue actor]]
 
+## WOOL Platform 
+* [Authoring your first WOOL dialogue](https://www.woolplatform.eu/documentation/wooleditor/wooleditor-authoring-first-dialogue.php)
+* [Setting up the WOOL Web Service](https://www.woolplatform.eu/documentation/java/webservice-setup.php)
+
 # Other resources
 
 ## WOOL Platform
