@@ -80,6 +80,7 @@ By default, the scripts for the intent planner are located in [`intent-planner/r
 
 The `bml_name` and `identifier` must match the character ID of the ASAP agent (and equivalent the `Agent Id` in Unity). Since our agent is controlled by the ASAP Realizer, we enter `ASAP` as the `engine`. The property `"dialogueActorClass":"UIControllableActor"` indicates that the available moves from an actor should be displayed in the Unity interface.
 
-To test your actor you should have an actual WOOL or DGEP dialogue in DAF, and it should be made available through the Topic Selection Engine. Creating and configuring those modules is covered in other tutorials. 
-
-TODO: Add steps to test the actor-agent connection once we have the other tutorials available.
+# Next steps
+In this tutorial you have configured the Intent Planner to control your agent in the Unity scene through the ASAP behaviour realiser.
+To test your actor you should have an actual WOOL or DGEP dialogue in DAF, and it should be made available through the Topic Selection Engine. Creating and configuring those modules is covered in other tutorials (TODO). 
+As a next step, install the [WOOL Editor Desktop](https://github.com/woolplatform/wool/tree/master/html5) and [create your first WOOL dialogue](https://www.woolplatform.eu/documentation/wooleditor/wooleditor-authoring-first-dialogue.php). Then, [install the WOOL Web Services](https://github.com/woolplatform/wool/tree/master/java/WoolWebService) (note: it works with Java 8) and [configure it](https://www.woolplatform.eu/documentation/java/webservice-setup.php) to add a (test) account for an end-user who will interact with your system and add your authored WOOL dialogues.
