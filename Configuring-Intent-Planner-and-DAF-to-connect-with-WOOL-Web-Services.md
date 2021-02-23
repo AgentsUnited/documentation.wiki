@@ -1,0 +1,1 @@
+In this tutorial we will configure the [Intent Planner](https://github.com/AgentsUnited/intent-planner) and [DAF](https://github.com/AgentsUnited/daf) components so that they connect to your local WOOL Web Services
