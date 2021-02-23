@@ -7,7 +7,7 @@ Complete these tutorials top to bottom to set up your own Agents United project!
 * [[Configuring a Unity agent as a dialogue actor]]
 * [Authoring your first WOOL dialogue](https://www.woolplatform.eu/documentation/wooleditor/wooleditor-authoring-first-dialogue.php)
 * [Setting up the WOOL Web Service](https://www.woolplatform.eu/documentation/java/webservice-setup.php)
-* [[Configuring Flipper and DAF to connect with WOOL]]
+* [[Configuring Intent Planner and DAF to connect with WOOL]]
 
 # Other resources
 
