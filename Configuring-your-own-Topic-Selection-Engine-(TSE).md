@@ -7,37 +7,22 @@ _Please note: Installing the WOOL Web Service before starting this tutorial is s
 
 # Table of contents
 
-[1. Getting started](#1-getting-started)
-
-   [1.1. Technical set-up / installation](11-technical-set-up--installation)
-
-   [1.2. Main classes](#12-main-classes)
-
-   [1.3. Testing and debugging the TSE](#13-testing-and-debugging-the-tse)
-
-[2. Building your own](#2-building-your-own)
-
-   [2.1. Defining a new topic agent](#21-defining-a-new-topic-agent)
-
-   [2.2. Do I want automatic topic selection or scripted topic selection?](#22-do-i-want-automatic-topic-selection-or-scripted-topic-selection)
-
-      [2.2.1. Automatic topic selection](#221-automatic-topic-selection)
-
-      [2.2.2. Scripted topic selection](#222-scripted-topic-selection)
-
-      [2.2.3. Starting a ‘menu’ dialogue](#223-starting-a-menu-dialogue)
-
-   [2.3. Defining your own scripted topic selection](#23-defining-your-own-scripted-topic-selection)
-
-      [2.3.1. Defining topics](#231-defining-topics)
-
-      [2.3.2. Defining selection parameters](#232-defining-selection-parameters)
-
-   [2.4. Defining your own automatic topic selection](#24-defining-your-own-automatic-topic-selection)
-
-      [2.4.1. Defining topics](#241-defining-topics)
-
-      [2.4.2. Defining selection parameters](#242-defining-selection-parameters)
+* [1. Getting started](#1-getting-started)
+* [1.1. Technical set-up / installation](11-technical-set-up--installation)
+* [1.2. Main classes](#12-main-classes)
+* [1.3. Testing and debugging the TSE](#13-testing-and-debugging-the-tse)
+* [2. Building your own](#2-building-your-own)
+* [2.1. Defining a new topic agent](#21-defining-a-new-topic-agent)
+* [2.2. Do I want automatic topic selection or scripted topic selection?](#22-do-i-want-automatic-topic-selection-or-scripted-topic-selection)
+* [2.2.1. Automatic topic selection](#221-automatic-topic-selection)
+* [2.2.2. Scripted topic selection](#222-scripted-topic-selection)
+* [2.2.3. Starting a ‘menu’ dialogue](#223-starting-a-menu-dialogue)
+* [2.3. Defining your own scripted topic selection](#23-defining-your-own-scripted-topic-selection)
+* [2.3.1. Defining topics](#231-defining-topics)
+* [2.3.2. Defining selection parameters](#232-defining-selection-parameters)
+* [2.4. Defining your own automatic topic selection](#24-defining-your-own-automatic-topic-selection)
+* [2.4.1. Defining topics](#241-defining-topics)
+* [2.4.2. Defining selection parameters](#242-defining-selection-parameters)
 
 
 
