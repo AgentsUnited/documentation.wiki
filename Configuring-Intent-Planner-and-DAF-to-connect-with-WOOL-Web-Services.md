@@ -1,4 +1,4 @@
-In this tutorial we will configure the [Intent Planner](https://github.com/AgentsUnited/intent-planner) and [DAF](https://github.com/AgentsUnited/daf) components so that they connect to the correct WOOl Web Services (WWS) endpoint.
+In this tutorial we will configure the [Intent Planner](https://github.com/AgentsUnited/intent-planner) and [DAF](https://github.com/AgentsUnited/daf) components so that they connect to the correct WOOL Web Services (WWS) endpoint.
 
 The WWS is used in Agents United to authenticate an end-user (the person who is interacting with the agents). You can store and retrieve variables and run a specific dialogue for this user. End-users do not use the WWS directly; their interactions with the system (through Unity) are processed by the Intent Planner and DAF, who in turn interface with the WWS to update variables and progress through the WOOL dialogue automatically. 
 
