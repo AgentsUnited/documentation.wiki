@@ -115,11 +115,8 @@ Finally, you add the node to the list of topic nodes.
 We need to know if the topics in the list are still relevant to discuss or if they have been discussed. Therefore, we add selection parameters to each topic. For a topic script, we will just add a parameter to check if the dialogue was completed. For example:
 
 `CategoricalSelectionParameter introductionCompleted = new CategoricalSelectionParameter("paUserCompletedIntroduction", 1.0);`
-
 `introductionCompleted.addToValueMap("true", 0.0);`
-
 `introductionCompleted.addToValueMap("false", 1.0);`
-
 `this.addSelectionParameterToNode(TopicName.INTRODUCTION, introductionCompleted);`
 
 Selection parameters can be continuous (0.0-1.0) or categorical (e.g., true/false, or man/woman/unknown). If the parameter is categorical, we map it to values between 0 and 1 (because computing relevance works with numbers). When defining if a dialogue has been completed, we will use a true/false categorical variable that we add to the node that it is relevant for. In this case, we have defined a ‘introductionCompleted’ parameter to determine if the introduction topic is still relevant and we add it to the introduction topic node. 
@@ -127,19 +124,12 @@ Selection parameters can be continuous (0.0-1.0) or categorical (e.g., true/fals
 Finally, for each parameter that we add to a script or structure, we need to make sure that it’s value will be looked up correctly in the WOOL Web Service. Therefore, we add these parameters to the SelectionParameterMapping class, which translates our internal variable names to the value names that need to be looked up in the WWS. For example, for our ‘introduction completed’ parameter we add: 
 
 `if(parameterName.equals("paUserCompletedIntroduction")) {`
-
     `if (this.getValueForVariable("paUserCompletedIntroduction").equals("true")) {`
-
         `valueMap.put(parameterName, "true");`
-
     `}`
-
     `else {`
-
         `valueMap.put(parameterName, "false");`
-
     `}`
-
 `}`
 
 In this case it might seem too much to map a variable to the same name, but it is be useful when defining variables for automatic topic selection where the same parameter might be used to boost one topic's relevance and restrict another's. 
@@ -159,56 +149,37 @@ _Please note: In our example, we state that the topic with the higher relevance 
 Defining topics for a topic structure goes in a similar manner as when defining them for a script. The main difference is that you also add nodes as subtopics to other nodes. For example:
 
 `TopicNode nodeIntroduction = new TopicNode(TopicName.INTRODUCTION, 0.0, 0.0);`
-
 `nodeIntroduction.setTopic(new Topic(Domain.PHYSICALACTIVITY, TopicName.INTRODUCTION));`
-
 `this.topicNodes.add(nodeIntroduction);`
-
 `this.startNode.addChild(nodeIntroduction);`
-
 
 ### 2.4.2. Defining selection parameters
 
 Defining selection parameters for automatic topic selection is also similar to defining them for scripts. However, for automatic topic selection, you can add as many as you’d like. For example, we can add a variable that increases a topic’s relevance if the introduction has not been completed: 
 
 `CategoricalSelectionParameter introductionCompletedEnabling = new CategoricalSelectionParameter("paUserCompletedIntroductionEnabling", 1.0);`
-
 `introductionCompletedEnabling.addToValueMap("true", 0.0);`
-
 `introductionCompletedEnabling.addToValueMap("false", 1.0);`
-
 `this.addSelectionParameterToNode(TopicName.INTRODUCTION, introductionCompletedEnabling);`
 
 While for other topics, you might want to decrease their relevance if the introduction has not been completed: 
 
 `CategoricalSelectionParameter introductionCompletedLimiting = new CategoricalSelectionParameter("paUserCompletedIntroductionLimiting", 1.0);`
-
 `introductionCompletedLimiting.addToValueMap("true", 1.0);`
-
 `introductionCompletedLimiting.addToValueMap("false", 0.0);`
-
 `this.addSelectionParameterToNode(TopicName.GOALSETTING, introductionCompletedLimiting);`
-
 `this.addSelectionParameterToNode(TopicName.FEEDBACK, introductionCompletedLimiting);`
-
 `this.addSelectionParameterToNode(TopicName.GATHERINFORMATION, introductionCompletedLimiting);`
 
 In your selection mapping, you can retrieve the values for both versions of the 'introductionCompleted' parameter with a joined bit of code:
 
 `if(parameterName.equals("paUserCompletedIntroductionEnabling") || parameterName.equals("paUserCompletedIntroductionLimiting")) {`
-
     `if (this.getValueForVariable("paUserCompletedIntroduction").equals("true")) {`
-
         `valueMap.put(parameterName, "true");`
-
     `}`
-
     `else {`
-
         `valueMap.put(parameterName, "false");`
-
     `}`
-
 `}`
 
 Make sure that you have added all of your topics and parameters (both in the structure and in the parameter mapping), and you have set up a topic agent with your structure in the user service. Once you have done this, you can test your structure through the `get-new-topic-for-domain` endpoint. In our case, we will have added the user’s `X-Auth-Token` to our request, and we will use ‘PHYSICALACTIVITY’ as the domain and the user’s email for ‘user’.
