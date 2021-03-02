@@ -104,7 +104,7 @@ A new topic can be defined, for example, as follows:
 
 Each topic is represented as a `TopicNode`. This node is given the same name as the topic it contains (`TopicName`). A `TopicName `is the name of the topic, which is also what will be returned as the selected topic (if the topic is selected). If you want to add new topic names, you can adjust the `TopicName `class, which contains a enumeration of all topic names. 
 
-The `aprioriValue` and `aprioriWeight` can be set to 0.0 (these are used in the automatic topic selection algorithm when calculating a topic’s relevance, so they are really relevant for scripts).
+The `aprioriValue` and `aprioriWeight` can be set to 0.0 (these are used in the automatic topic selection algorithm when calculating a topic’s relevance, so they are not really relevant for scripts).
 
 You also add a `Topic` to the node you defined. This topic has a domain (usually equal to that of the topic agent that you are building the script for) and the previously set topic name. 
 
