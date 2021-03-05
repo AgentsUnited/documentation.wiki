@@ -70,7 +70,7 @@ Finally, the fourth and fifth parameters are used to set a topic structure (need
 
 There are two ways in which topics can be selected: automatic or scripted. You can let your topic agent use one or a mix of both (as stated in the previous secton, you can set this with the `scriptedSelectionProbability `setting). To help you choose, we will first shortly explain how both approaches work in general.
 
-To give an example: Say your virtual coach has dialogues available (as separate WOOL files or dialogue games) for four topics. They can talk about two social topics: _introduction_ and _share a background story_. They can also talk about two coaching topics: _goal-setting_ and _feedback_. 
+We will use a working example: Say your virtual coach has dialogues available (as separate WOOL files or dialogue games) for four topics. They can talk about two social topics: _introduction_ and _share a background story_. They can also talk about two coaching topics: _goal-setting_ and _feedback_. 
 
 ### 2.2.1. Automatic topic selection
 If you decide to implement automatic topic selection, these topics are included in a hierarchical structure (a topic tree), for example: 
@@ -89,12 +89,15 @@ In scripted topic selection, you can define a list of topics that will be discus
 
 Alternatively, both automatic and scripted topic selection can be used to start a ‘menu’ dialogue, in which you simply ask users what they want to discuss and their responses linking to different dialogue files. If you define a topic structure or script with a `menu` topic as the only topic, their behaviour will be the same. 
 
-## 2.3. Defining your own scripted topic selection
+## 2.3. Building/defining your own
+
+### 2.3.1. Scripted topic selection
 For scripted topic selection, you need to define a list of topics and a set of selection parameters. A basic `TopicScript` class can be found in `topicselection/model/`. You can extend this class to define your own script. For an example of such an extension you can look at the `TopicScriptGeneral` class.
 
 In your new class you add topics to a list in a specific order and the TSE will check if they should be selected in that order.
 
-### 2.3.1. Defining topics
+**2.3.1.1. Defining topics**
+
 A new topic can be defined, for example, as follows: 
 
 `TopicNode nodeIntroduction = new TopicNode(TopicName.INTRODUCTION, 0.0, 0.0);`
@@ -111,7 +114,7 @@ You also add a `Topic` to the node you defined. This topic has a domain (usually
 
 Finally, you add the node to the list of topic nodes. 
 
-### 2.3.2. Defining selection parameters
+**2.3.1.2 Defining selection parameters**
 
 We need to know if the topics in the list are still relevant to discuss or if they have been discussed. Therefore, we add selection parameters to each topic. For a topic script, we will just add a parameter to check if the dialogue was completed. For example:
 
@@ -147,7 +150,7 @@ In this case it might seem too much to map a variable to the same name, but it i
 
 If you have defined all your topics and selection parameters and you have added your topic agent in the user service, you can test your script through the `get-new-topic-for-domain` endpoint. In our case, we will have added the user’s `X-Auth-Token` to our request, and we will use ‘GENERAL’ as the domain and the user’s email for ‘user’ (please note that that email is only used to keep track of users in the user service; the X-Auth-Token indicates for which user the variables will be retrieved).  
 
-## 2.4. Defining your own automatic topic selection
+### 2.3.2 Defining your own automatic topic selection
 
 For automatic topic selection, you need to define a topic structure and add selection parameters to each of the topics in that structure. A basic `TopicStructure `class can be found in `topicselection/model/`. You can extend this class to define your own topic structure. Examples can be found in `TopicStructureChronicPain`, `TopicStructureCognition`, `TopicStructurePeer`, `TopicStructurePhysicalActivity` or `TopicStructureSocial`. 
 
