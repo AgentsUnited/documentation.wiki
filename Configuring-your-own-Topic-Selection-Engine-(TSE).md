@@ -47,7 +47,7 @@ In the service controller class, the endpoints for the TSE service are defined.
 
 ## 1.3. Testing and debugging the TSE
 
-Testing for the TSE can be done by accessing the Swagger interface at, for example, `http://localhost:8080/topic-selection-engine`. To use this interface, you need to enter the `X-Auth-Token` for the user account that you are testing with at the top right using the green _Authorize _button. You get this token by calling the `auth/login` endpoint of the WWS (e.g., using the WWS Swagger interface). The token is then used to access that user’s variable store in the WOOL service. 
+Testing for the TSE can be done by accessing the Swagger interface at, for example, `http://localhost:8080/topic-selection-engine`. To use this interface, you need to enter the `X-Auth-Token` for the user account that you are testing with at the top right using the green _Authorize_ button. You get this token by calling the `auth/login` endpoint of the WWS (e.g., using the WWS Swagger interface). The token is then used to access that user’s variable store in the WOOL service. 
 
 The logs for the TSE can be found in the `/log` subfolder of the directory that is defined for the `ceconfigDataDir` in the TSE’s `gradle.properties` file. You can add to these logs from the main classes by adding `logger.info()` lines to the code. For example, `logger.info(e.toString);` can be used to print the actual error message in the catch of a try-catch.
 
@@ -56,7 +56,7 @@ The logs for the TSE can be found in the `/log` subfolder of the directory that 
 As stated previously, a topic agent in the TSE can be defined to either select topics in an automatic way or from a script. By setting up a topic agent, you can finetune this process to your preferences. 
 
 ## 2.1. Defining a new topic agent
-The code you pulled from git contains a number of example topic agents, which are used in the demonstrator of the Agents United platform (topic agents to match a set of 5 coaches, specifically). If you go to the `UserService `class, you can see that on lines 44-49 there are a number of `addTopicAgent` lines. The first 5 are agents that will only use the automatic selection mechanism. The last one is an agent that will only do scripted selection. We will go into choosing one or the other in section 2.2. 
+The code you pulled from git contains a number of example topic agents, which are used in the demonstrator of the Agents United platform (topic agents to match a set of 5 coaches, specifically). If you go to the `UserService` class, you can see that on lines 44-49 there are a number of `addTopicAgent` lines. The first 5 are agents that will only use the automatic selection mechanism. The last one is an agent that will only do scripted selection. We will go into choosing one or the other in section 2.2. 
 
 To define a new agent you can create a new line here. However, since you probably want to use the `selectTopicForDomain` endpoint to request a new topic, this agent will need a unique domain. The available domains are defined in the domain class (`topicselection/model/`), and you can add one there (note that you need to use the full caps domain name when calling the endpoint).
 
