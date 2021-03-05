@@ -10,7 +10,7 @@ The HTTP POST and GET endpoints for the WWS are configured in [`intent-planner/r
 
 * Environment `authEnv` does the user authentication. Modify the `params.AuthServiceMiddleware.properties.HTTPRequestURL` to point to your local WWS instance. For example: `http://localhost:8080/wool/v1/auth/login`. Also modify the `params.username` and `params.password` to match the username and password of the end user that you [configured for your WWS](https://www.woolplatform.eu/documentation/java/webservice-setup.php#adding-users) to have them filled automatically in the user interface.
 * Environment `skb` stores and retrieves user variables. Modify the `params.set-variables.properties.HTTPRequestURL` and `params.get-variables.properties.HTTPRequestURL` to point to your local WWS instance. For example: `http://localhost:8080/wool/v1/variables`
-* Environment `cce` retrieves the next topic from the [topic selection engine](https://github.com/AgentsUnited/topic-selection-engine) (TODO: this still needs to be documented). Modify the `params.get-new-topic.properties.HTTPRequestURL` to point to your local WWS. For example: `http://localhost:8080/topic-selection-engine/get-new-topic`
+* Environment `cce` retrieves the next topic from the [topic selection engine](https://github.com/AgentsUnited/topic-selection-engine). Modify the `params.get-new-topic.properties.HTTPRequestURL` to point to your local WWS. For example: `http://localhost:8080/topic-selection-engine/get-new-topic`
 
 These new endpoints should now be loaded the next time you start the intent planner.
 
