@@ -23,7 +23,7 @@ _Please note: [Installing the WOOL Web Service](https://www.woolplatform.eu/docu
 ## 1.1. Technical set-up / installation
 
 The code for the TSE can be found [here](https://github.com/AgentsUnited/topic-selection-engine).
-There are instructions for setting up the TSE in the ReadMe. You may notice that the installation requirements and process are almost the same as for the WOOL Web Service. This is because the WWS and the TSE used to be part of one larger application.
+There are instructions for setting up the TSE in the ReadMe. You may notice that the installation requirements and process are almost the same as for the WOOL Web Service. This is because the WWS and the TSE used to be part of one larger application. If installing on the same computer, they can both use the same instance of Tomcat.
 
 The TSE needs access to the WWS to work. That is, the TSE uses variables to determine which topic it will return and those variables and their values are stored in the WWS. Therefore, you need to set the path to your installation of the WWS in the TSE’s `gradle.properties` file (the `ceconfigWoolServiceUrl` parameter, for example: `http://localhost:8080/wool/v1/` when using a local host). 
 
