@@ -2,7 +2,7 @@ In this tutorial we will configure the [Intent Planner](https://github.com/Agent
 
 The WWS is used in Agents United to authenticate an end-user (the person who is interacting with the agents). You can store and retrieve variables and run a specific dialogue for this user. End-users do not use the WWS directly; their interactions with the system (through Unity) are processed by the Intent Planner and DAF, who in turn interface with the WWS to update variables and progress through the WOOL dialogue automatically. 
 
-This tutorial assumes you have downloaded and [built the intent planner](https://github.com/AgentsUnited/intent-planner#build) module and [have DAF running](https://github.com/AgentsUnited/daf). Furthermore, it assumes you have [installed WOOL Web Services on your own machine](https://www.woolplatform.eu/documentation/java/webservice-setup.php).
+This tutorial assumes you have downloaded and [built the intent planner](https://github.com/AgentsUnited/intent-planner#build) module and [have DAF running](https://github.com/AgentsUnited/daf). Furthermore, it assumes you have installed and configured [WOOL Web Services](https://www.woolplatform.eu/documentation/java/webservice-setup.php) and the [Topic Selection Engine](https://github.com/AgentsUnited/documentation/wiki/Configuring-your-own-Topic-Selection-Engine-%28TSE%29) on your own machine.
 
 # Configuring the Intent Planner
 
