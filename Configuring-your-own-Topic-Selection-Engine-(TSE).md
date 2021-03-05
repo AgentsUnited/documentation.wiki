@@ -15,8 +15,9 @@ _Please note: [Installing the WOOL Web Service](https://www.woolplatform.eu/docu
 [2. Building your own](#2-building-your-own)
 * [2.1. Defining a new topic agent](#21-defining-a-new-topic-agent)
 * [2.2. Do I want automatic topic selection or scripted topic selection?](#22-do-i-want-automatic-topic-selection-or-scripted-topic-selection)
-* [2.3. Defining your own scripted topic selection](#23-defining-your-own-scripted-topic-selection)
-* [2.4. Defining your own automatic topic selection](#24-defining-your-own-automatic-topic-selection)
+* [2.3. Building your own](#23-buildingdefining-your-own)
+* [2.3.1. Defining your own scripted topic selection](#231-defining-your-own-scripted-topic-selection)
+* [2.3.2. Defining your own automatic topic selection](#232-defining-your-own-automatic-topic-selection)
 
 # 1. Getting started
 
@@ -91,7 +92,7 @@ Alternatively, both automatic and scripted topic selection can be used to start 
 
 ## 2.3. Building/defining your own
 
-### 2.3.1. Scripted topic selection
+### 2.3.1. Defining your own scripted topic selection
 For scripted topic selection, you need to define a list of topics and a set of selection parameters. A basic `TopicScript` class can be found in `topicselection/model/`. You can extend this class to define your own script. For an example of such an extension you can look at the `TopicScriptGeneral` class.
 
 In your new class you add topics to a list in a specific order and the TSE will check if they should be selected in that order.
