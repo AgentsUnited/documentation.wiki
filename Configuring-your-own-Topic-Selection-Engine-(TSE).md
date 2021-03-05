@@ -3,7 +3,7 @@
 The Topic Selection Engine is a web service that selects and returns a new topic for conversation. Originally, this component was developed for a virtual coaching application where each coach (agent) would have their own set of topics. 
 After this tutorial, you will have a component that returns a new topic to discuss based on the information that is stored in the WOOL Web Service (WWS) for your user.
 
-_Please note: Installing the WOOL Web Service before starting this tutorial is strongly recommended since the TSE won't work without it._
+_Please note: [Installing the WOOL Web Service](https://www.woolplatform.eu/documentation/java/webservice-setup.php) before starting this tutorial is strongly recommended since the TSE won't work without it._
 
 # Table of contents
 
