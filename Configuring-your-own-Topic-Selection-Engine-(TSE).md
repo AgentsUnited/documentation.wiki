@@ -34,6 +34,7 @@ _Service manager_
 The main class in the TSE is the service manager. If a request is made for a new topic (for a user), the service manager will check if there is an active user service for that user (using the `userId `sent to the endpoint). If there is, it will select it. If there is not, a new user service is created. 
 
 _User service_
+
 A user service handles the topic selection for a specific user. It contains a data controller (used to retrieve variable values from the WOOL Web Service; using the _X-Auth-Token_ send to the endpoint) and one or more Topic Agents. The idea is that each topic agent mirrors a conversational agent in the application that you are building. All agents share the same topic selection algorithm, but since defined topics and settings may differ the resulting topic selection can behave differently for each agent. 
 
 _Topic Agent_
