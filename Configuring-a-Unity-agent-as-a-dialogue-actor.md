@@ -33,6 +33,8 @@ First, open a terminal or command prompt and navigate to the root of your `inten
 ant run -Drun.main.class=eu.couch.hmi.starters.AsapCouchStarter -Dlogback.configurationFile=logconf.xml -Drun.argline="-audioport 6669 -launchspecfile couchlaunch.json"
 ```
 
+> **_NOTE:_**  [`ant`](https://ant.apache.org/manual/install.html) is an external tool that downloads required dependencies and launches the program with the necessary parameters. Ant should already be available on your PC if you followed the [build instructions](https://github.com/AgentsUnited/intent-planner#build) for the intent planner.
+
 This launches ASAP and tells it to send audio on port 6669, and to load all the agents that are defined in the `couchlaunch.json` file that you edited earlier. ASAP now tries to connect to Unity to figure out which agents are present.
 
 Next, play your unity scene and wait for your agent to appear. You will notice that ASAP and Unity now exchange information about the agent, like the number of bones in its skeleton and face. Your terminal that is running ASAP should look similar to this:
