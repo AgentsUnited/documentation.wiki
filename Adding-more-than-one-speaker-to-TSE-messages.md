@@ -1,4 +1,4 @@
-Currently, the Topic Selection Engine's topic message only contains the main speaker for a dialogue. 
+Currently, the Topic Selection Engine's topic message only contains the main speaker for a dialogue. However, when initialising a dialogue in the Unity Scene and in the Dialogue and Argumentation Framework, we also need to know which other speakers will have a role.
 Therefore, you need to add the other speakers in your dialogue to the topic message.
 
 This page contains some short documentation for the hack that for now can be used for that.
