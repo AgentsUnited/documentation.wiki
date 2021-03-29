@@ -8,6 +8,7 @@ Complete these tutorials top to bottom to set up your own Agents United project!
 * [Authoring your first WOOL dialogue](https://www.woolplatform.eu/documentation/wooleditor/wooleditor-authoring-first-dialogue.php)
 * [Setting up the WOOL Web Service](https://www.woolplatform.eu/documentation/java/webservice-setup.php)
 * [[Configuring your own Topic Selection Engine (TSE)]]
+* [[Adding more than one speaker to TSE messages]]
 * [[Configuring Intent Planner and DAF to connect with WOOL Web Services]]
 
 # Other resources
