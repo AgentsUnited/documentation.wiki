@@ -3,8 +3,8 @@ Therefore, you need to add the other speakers in your dialogue to the topic mess
 
 This page contains some short documentation for the hack that for now can be used for that.
 
-The TSE's topic message is instantiated from the `ServiceController`-class ({TSE}/controller). 
-You can add the additional speakers for specific topics in the `generateTopicMessage` function.
+The TSE's topic message is instantiated from the [`ServiceController`](https://github.com/AgentsUnited/topic-selection-engine/blob/master/src/main/java/eu/agentsunited/topicselectionengine/controller/ServiceController.java)-class ({TSE}/controller). 
+You can add the additional speakers for specific topics in the [`generateTopicMessage`](https://github.com/AgentsUnited/topic-selection-engine/blob/93e6bd0502738fa53f3abfcb9e470ac1a6d74ba9/src/main/java/eu/agentsunited/topicselectionengine/controller/ServiceController.java#L93) function.
 There is already some code there from the demonstrator, which does this for the demonstrator dialogues. 
 You can make the following changes: 
 * You can add the Agent's name to the message or change their name to match your agent. Lines 99-117 show how to do this. 
