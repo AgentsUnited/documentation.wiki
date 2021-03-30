@@ -59,7 +59,7 @@ As stated previously, a topic agent in the TSE can be defined to either select t
 ## 2.1. Defining a new topic agent
 The code you pulled from git contains a number of example topic agents, which are used in the demonstrator of the Agents United platform (topic agents to match a set of 5 coaches, specifically). If you go to the `UserService` class (`{TSE}/src/main/java/eu/agentsunited/topicselectionengine/topicselection/UserService.java`), you can see that on lines 44-49 there are a number of `addTopicAgent` lines. The first 5 are agents that will only use the automatic selection mechanism. The last one is an agent that will only do scripted selection. We will go into choosing one or the other in section 2.2. 
 
-To define a new agent you can create a new line here. However, since you probably want to use the `selectTopicForDomain` endpoint to request a new topic, this agent will need a unique domain. The available domains are defined in the domain class (`topicselection/model/`), and you can add one there (note that you need to use the full caps domain name when calling the endpoint).
+To define a new agent you can create a new line here. However, since you probably want to use the `get-new-topic-for-domain` endpoint to request a new topic, this agent will need a unique domain. The available domains are defined in the domain class (`topicselection/model/`), and you can add one there (note that you need to use the full caps domain name when calling the endpoint).
 
 The second parameter for a new topic agent defines the data controller. If you are using the WOOL Web Service, the standard one should be fine. Just set this to `this.datacontroller`. 
 
