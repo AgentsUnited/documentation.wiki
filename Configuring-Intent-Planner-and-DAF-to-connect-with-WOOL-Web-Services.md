@@ -25,7 +25,7 @@ Modify each of the following python files:
 
 Stop any running instance of DAF (for example by pressing `CTRL+C` in the console window) and start DAF again by double-clicking the [`run.bat`](https://github.com/AgentsUnited/daf/blob/master/run.bat).
 
-## DAF and WWS on same machine
+## Running DAF and WWS on same machine
 
 If you run Docker on the same machine as the Wool Web Service, you need some additional configuration to allow Docker containers to reach the services running on the host (`localhost` does not work for this). Some relevant StackExchange discussions [here](https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach) and [here](https://stackoverflow.com/questions/31324981/how-to-access-host-port-from-docker-container/43541732#43541732). What seems to work is to add the following configuration to the `controller`, `dgep`, `wool` and `utterance_generator` containers in [`daf/daf-core/docker-compose.yml`](https://github.com/AgentsUnited/daf/blob/master/daf-core/docker-compose.yml):
 
