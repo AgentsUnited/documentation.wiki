@@ -16,9 +16,20 @@ These new endpoints should now be loaded the next time you start the intent plan
 
 # Configuring DAF
 
-DAF uses the WWS to retrieve variables and to start/progress through a WOOL dialogue. The endpoints are configured as part of the `utterance generator` and `wool` modules within DAF. Modify each of the following python files:
+DAF uses the WWS to retrieve variables and to start/progress through a WOOL dialogue. The endpoints are configured as part of the `utterance generator` and `wool` modules within DAF. 
 
-* [`daf/daf-core/modules/utterance_generator/src/content/variable_manager.py`](https://github.com/AgentsUnited/daf/blob/master/daf-core/modules/utterance_generator/src/content/variable_manager.py) on [line 8](https://github.com/AgentsUnited/daf/blob/d7ee9fd187a64466f56515ef881aa7b17a6ad8da/daf-core/modules/utterance_generator/src/content/variable_manager.py#L8) modify the variable `_content_location` to point to the local WWS instance. For example: `http://localhost:8080/wool/v1` 
-* [`daf/daf-core/modules/wool/src/handlers/request.py`](https://github.com/AgentsUnited/daf/blob/master/daf-core/modules/wool/src/handlers/request.py) on [line 30](https://github.com/AgentsUnited/daf/blob/d7ee9fd187a64466f56515ef881aa7b17a6ad8da/daf-core/modules/wool/src/handlers/request.py#L30) modify the variable `self.server` to point to your local WWS. For example: `http://localhost:8080/wool/v1/dialogue/`
+Modify each of the following python files:
+
+* [`daf/daf-core/modules/utterance_generator/src/content/variable_manager.py`](https://github.com/AgentsUnited/daf/blob/master/daf-core/modules/utterance_generator/src/content/variable_manager.py) on [line 8](https://github.com/AgentsUnited/daf/blob/d7ee9fd187a64466f56515ef881aa7b17a6ad8da/daf-core/modules/utterance_generator/src/content/variable_manager.py#L8) modify the variable `_content_location` to point to the local WWS instance. For example: `http://<IP-address>:8080/wool/v1` 
+* [`daf/daf-core/modules/wool/src/handlers/request.py`](https://github.com/AgentsUnited/daf/blob/master/daf-core/modules/wool/src/handlers/request.py) on [line 30](https://github.com/AgentsUnited/daf/blob/d7ee9fd187a64466f56515ef881aa7b17a6ad8da/daf-core/modules/wool/src/handlers/request.py#L30) modify the variable `self.server` to point to your local WWS. For example: `http://<IP-address>:8080/wool/v1/dialogue/`
 
 Stop any running instance of DAF (for example by pressing `CTRL+C` in the console window) and start DAF again by double-clicking the [`run.bat`](https://github.com/AgentsUnited/daf/blob/master/run.bat).
+
+## DAF and WWS on same machine
+
+If you run Docker on the same machine as the Wool Web Service, you need some additional configuration to allow Docker containers to reach the services running on the host (`localhost` does not work for this). Some relevant StackExchange discussions [here](https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach) and [here](https://stackoverflow.com/questions/31324981/how-to-access-host-port-from-docker-container/43541732#43541732). What seems to work is to add the following configuration to the `controller`, `dgep`, `wool` and `utterance_generator` containers in [`daf/daf-core/docker-compose.yml`](https://github.com/AgentsUnited/daf/blob/master/daf-core/docker-compose.yml), and use hostname `host.docker.internal` as the hostname in the WWS endpoint URI.
+
+```
+extra_hosts:
+- "host.docker.internal:host-gateway"
+```
