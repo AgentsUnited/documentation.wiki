@@ -27,9 +27,11 @@ Stop any running instance of DAF (for example by pressing `CTRL+C` in the consol
 
 ## DAF and WWS on same machine
 
-If you run Docker on the same machine as the Wool Web Service, you need some additional configuration to allow Docker containers to reach the services running on the host (`localhost` does not work for this). Some relevant StackExchange discussions [here](https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach) and [here](https://stackoverflow.com/questions/31324981/how-to-access-host-port-from-docker-container/43541732#43541732). What seems to work is to add the following configuration to the `controller`, `dgep`, `wool` and `utterance_generator` containers in [`daf/daf-core/docker-compose.yml`](https://github.com/AgentsUnited/daf/blob/master/daf-core/docker-compose.yml), and use hostname `host.docker.internal` as the hostname in the WWS endpoint URI.
+If you run Docker on the same machine as the Wool Web Service, you need some additional configuration to allow Docker containers to reach the services running on the host (`localhost` does not work for this). Some relevant StackExchange discussions [here](https://stackoverflow.com/questions/24319662/from-inside-of-a-docker-container-how-do-i-connect-to-the-localhost-of-the-mach) and [here](https://stackoverflow.com/questions/31324981/how-to-access-host-port-from-docker-container/43541732#43541732). What seems to work is to add the following configuration to the `controller`, `dgep`, `wool` and `utterance_generator` containers in [`daf/daf-core/docker-compose.yml`](https://github.com/AgentsUnited/daf/blob/master/daf-core/docker-compose.yml):
 
 ```
 extra_hosts:
 - "host.docker.internal:host-gateway"
 ```
+
+Then use hostname `host.docker.internal` as the hostname in the WWS endpoint URI, for example `http://host.docker.internal:8080/wool/v1`
