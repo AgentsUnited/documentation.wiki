@@ -34,4 +34,4 @@ extra_hosts:
 - "host.docker.internal:host-gateway"
 ```
 
-Then use hostname `host.docker.internal` as the hostname in the WWS endpoint URI, for example `http://host.docker.internal:8080/wool/v1`
+Then use hostname `host.docker.internal` as the hostname in the WWS endpoint URI, for example `http://host.docker.internal:8080/wool/v1`. You may need to update your firewall on the host to allow network traffic from the Docker containers.
