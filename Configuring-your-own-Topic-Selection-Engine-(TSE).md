@@ -117,7 +117,7 @@ Finally, you add the node to the list of topic nodes.
 
 **2.3.1.2 Defining selection parameters**
 
-We need to know if the topics in the list are still relevant to discuss or if they have been discussed. Therefore, we add selection parameters to each topic. For a topic script, we will just add a parameter to check if the dialogue was completed. For example when adding an `is the introduction completed?'-parameter to the Introduction `TopicNode`:
+We need to know if the topics in the list are still relevant to discuss or if they have been discussed. Therefore, we add selection parameters to each topic. For a topic script, we will just add a parameter to check if the dialogue was completed. For example when adding an 'is the introduction completed?'-parameter to the Introduction `TopicNode`:
 
 `CategoricalSelectionParameter introductionCompleted = new CategoricalSelectionParameter("paUserCompletedIntroduction", 1.0);`
 
