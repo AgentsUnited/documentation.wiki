@@ -14,6 +14,8 @@ The HTTP POST and GET endpoints for the WWS are configured in [`intent-planner/r
 
 These new endpoints should now be loaded the next time you start the intent planner.
 
+(Note: the `authEnv` also has `params.SSOCCEMiddleware` with a `HTTPRequestURL`. This can be ignored since it is not currently used.)
+
 # Configuring DAF
 
 DAF uses the WWS to retrieve variables and to start/progress through a WOOL dialogue. The endpoints are configured as part of the `utterance generator` and `wool` modules within DAF. 
